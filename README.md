@@ -1,6 +1,6 @@
 # Hello, I’m Safin! 🐞
 
-I’m a 3rd-year **Software Engineering** student with a strong focus on **Data Science and Machine Learning**.  
+I’m a final-year **Software Engineering** student with a strong focus on **Data Science and Machine Learning**.  
 I like turning complex data into actionable insights and building clean, reproducible pipelines.
 
 ---
