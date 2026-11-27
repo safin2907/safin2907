@@ -39,3 +39,4 @@ I like turning complex data into actionable insights and building clean, reprodu
 ### Connect With Me
 - ✉️ Email: [safin2907@gmail.com](mailto:safin2907@gmail.com)  
 - 🔗 LinkedIn: [Safin Siddiqua](https://www.linkedin.com/in/safin-siddiqua-7bb161291?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BVmHJ0zNKSwacYNloB%2BP4%2Bw%3D%3D)
+- 🔗 Kaggle: [safin2907](https://www.kaggle.com/safin2907)
